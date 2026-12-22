@@ -9,7 +9,7 @@
 ```bash
 $ git clone [https://github.com/na-to331575/robosys2026.git](https://github.com/na-to331575/robosys2026.git)
 $ cd robosys2026
-$ chmod +x rmcalc plus
+$ chmod +x rmcalc plus```
 
 コマンド一覧
 rmcalc コマンド
@@ -25,15 +25,15 @@ rmcalc コマンド
 標準入力から 重量 回数 を半角スペース区切りで渡します。複数行（複数セット）の一括計算にも対応しています。
 
 1セット分を計算する場合
-Bash
+```Bash
 $ echo "60 10" | ./rmcalc
-75.0
+75.0```
 複数セット分をまとめて計算する場合
 
-Bash
+```Bash
 $ printf "60 10\n80 5\n" | ./rmcalc
 75.0
-90.0
+90.0```
 エラーの仕様
 以下の不正な入力が渡された場合は標準エラー出力にメッセージを表示し、終了ステータス 1 で異常終了します。
 
